@@ -1,0 +1,8 @@
+mcp[cli]>=1.0.0,<2
+vinted-api-wrapper>=0.3.9
+vinted-scraper>=5.0.0
+beautifulsoup4>=4.12.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+uvicorn>=0.30.0
+starlette>=0.38.0
